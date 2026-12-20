@@ -68,7 +68,7 @@
 					</tr>
 					<tr>
 						<td></td>
-						<td><label class="ui-blue"><input type="submit" name="submit" value="更新" /></label></td>
+						<td><label class="ui-blue"><input type="submit" name="submit" value="添加" /></label></td>
 					</tr>
 				</table>
 			</form>

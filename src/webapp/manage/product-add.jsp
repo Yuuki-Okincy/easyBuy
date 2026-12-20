@@ -50,7 +50,7 @@
 	<div class="main">
 		<h2>添加商品</h2>
 		<div class="manage">
-			<form action="manage-result.jsp">
+			<form action="manage-result.jsp" method="post" enctype="multipart/form-data">
 			  <table class="form">
 			    <tr>
 			      <td class="field">商品名称(*)：</td>

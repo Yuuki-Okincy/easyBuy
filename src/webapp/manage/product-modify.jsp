@@ -50,7 +50,7 @@
 	<div class="main">
 		<h2>修改商品</h2>
 		<div class="manage">
-			<form action="manage-result.jsp" enctype="multipart/form-data">
+			<form action="manage-result.jsp" method="post" enctype="multipart/form-data">
 				<table class="form">
 					<tr>
 						<td class="field">商品名称(*)：</td>
@@ -87,7 +87,7 @@
 					</tr>
 					<tr>
 						<td></td>
-						<td><label class="ui-blue"><input type="submit" name="submit" value="添加" /></label></td>
+						<td><label class="ui-blue"><input type="submit" name="submit" value="修改" /></label></td>
 					</tr>
 				</table>
 			</form>
