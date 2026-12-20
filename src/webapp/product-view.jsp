@@ -63,9 +63,9 @@
 			<h2>最近浏览</h2>
 			<dl class="clearfix">
 				<dt><img src="images/product/0_tiny.gif" /></dt>
-				<dd><a href="product-view.html">法国德菲丝松露精品巧克力500g/盒</a></dd>
+				<dd><a href="product-view.jsp">法国德菲丝松露精品巧克力500g/盒</a></dd>
 				<dt><img src="images/product/0_tiny.gif" /></dt>
-				<dd><a href="product-view.html">法国德菲丝松露精品巧克力500g/盒</a></dd>
+				<dd><a href="product-view.jsp">法国德菲丝松露精品巧克力500g/盒</a></dd>
 			</dl>
 		</div>
 	</div>
