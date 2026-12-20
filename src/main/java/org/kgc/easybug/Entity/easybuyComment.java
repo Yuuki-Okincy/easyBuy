@@ -14,5 +14,5 @@ public class easybuyComment {
     private String ec_content;
     private Date ec_create_time;
     private Date ec_reply_time;
-    private Date ec_nick_name;
+    private String ec_nick_name;
 }
