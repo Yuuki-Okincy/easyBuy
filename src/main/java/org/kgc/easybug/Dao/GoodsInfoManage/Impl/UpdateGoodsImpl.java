@@ -9,6 +9,7 @@ public class UpdateGoodsImpl extends BaseDao implements UpdateGoods {
     @Override
     public int updateGoods(easybuyProduct easybuy_product) {
         try{
+            getConn();
             String sql = "update easybuy_product set " +
                     "ep_name = ?," +
                     " ep_description = ?," +
@@ -30,7 +31,8 @@ public class UpdateGoodsImpl extends BaseDao implements UpdateGoods {
             return ps.executeUpdate();
         }catch (Exception e){
             throw new RuntimeException(e);
+        } finally {
+            closeAll();
         }
-
     }
 }
