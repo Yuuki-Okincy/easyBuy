@@ -9,10 +9,10 @@ function createXMLHttpRequest(){
 		}
 	}catch(e1){
 		try{
-			xmlhttp = new ActiveXObject("Msxml2.XMLTTP");
+			xmlhttp = new ActiveXObject("Msxml2.XMLHTTP");
 		}catch(e2){
 			try{
-				xmlhttp = new ActiveXObject("Microsoft.XMLTTP");
+				xmlhttp = new ActiveXObject("Microsoft.XMLHTTP");
 			}catch(e3){
 				xmlhttp = null;
 			}
