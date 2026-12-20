@@ -165,3 +165,12 @@ function reloadPrice(id, status,stock)
 	doAjax(null,"servlet/ChangeNumsAction?rnd="+Math.random()+"&ep_id="+id+"&newNums="+number.value);
 	
 }
+function delShopping(id)
+{
+	if(confirm("确定要删除该商品吗？")){
+		var row = document.getElementById("product_id_" + id);
+		if(row != null){
+			row.parentNode.removeChild(row);
+		}
+	}
+}
