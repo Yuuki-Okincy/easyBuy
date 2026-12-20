@@ -37,10 +37,6 @@ function CheckItem(obj)
 				msgBox.innerHTML = "回复内容不能为空";
 				msgBox.className = "error";
 				return false;
-			} else if(obj.value != document.getElementById("passWord").value) {
-				msgBox.innerHTML = "两次输入的密码不相同";
-				msgBox.className = "error";
-				return false;
 			}
 			break;
 		case "productName":
