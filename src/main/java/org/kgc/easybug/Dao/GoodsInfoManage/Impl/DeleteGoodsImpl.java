@@ -8,12 +8,15 @@ public class DeleteGoodsImpl extends BaseDao implements DeleteGoods {
     @Override
     public int deleteGoods(int id) {
         try{
+            getConn();
             String sql = "delete from easybuy_product where ep_id = ?";
             ps=conn.prepareStatement(sql);
             ps.setInt(1,id);
             return ps.executeUpdate();
         }catch (Exception e){
             throw new RuntimeException(e);
+        } finally {
+            closeAll();
         }
     }
 }
