@@ -35,13 +35,15 @@ public class ManageUsersImpl extends BaseDao implements ManageUsers {
     @Override
     public int deleteUser(int id) {
         try{
-            String sql = "delete from easybuy_user where easybuy_user.eu_user_id = ?";
+            getConn();
+            String sql = "delete from easybuy_user where eu_user_id = ?";
             ps = conn.prepareStatement(sql);
             ps.setString(1, String.valueOf(id));
-            ps.executeUpdate();
-            return 1;
+            return ps.executeUpdate();
         }catch (Exception e){
             throw new RuntimeException(e);
+        } finally {
+            closeAll();
         }
     }
 }
