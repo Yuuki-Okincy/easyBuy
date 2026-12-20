@@ -48,7 +48,6 @@ public class EditCategoryImpl extends BaseDao implements EditCategory {
         }catch (Exception e){
             throw new RuntimeException(e);
         }
-        return 1;
     }
 
     @Override
