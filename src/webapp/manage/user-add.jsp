@@ -54,7 +54,7 @@
 				<table class="form">
 					<tr>
 						<td class="field">用户名(*)：</td>
-						<td><input type="text" class="text" name="userName" readonly="readonly" /></td>
+						<td><input type="text" class="text" name="userName" /></td>
 					</tr>
 					<tr>
 						<td class="field">真实姓名(*)：</td>
@@ -66,7 +66,7 @@
 					</tr>
 					<tr>
 						<td class="field">性别：</td>
-						<td><input type="radio" name="sex" value="1" checked="checked" />男 <input type="radio" name="sex" value="1" />女</td>
+						<td><input type="radio" name="sex" value="T" checked="checked" />男 <input type="radio" name="sex" value="F" />女</td>
 					</tr>
 					<tr>
 						<td class="field">出生日期：</td>
@@ -95,7 +95,7 @@
 					</tr>
 					<tr>
 						<td class="field">电子邮件：</td>
-						<td><input type="text" class="text" name="email" value="" id="email" /></td>
+						<td><input type="text" class="text" name="email" id="email" /></td>
 					</tr>
 					<tr>
 						<td class="field">地址(*)：</td>
@@ -103,7 +103,7 @@
 					</tr>
 					<tr>
 						<td></td>
-						<td><label class="ui-blue"><input type="submit" name="submit" value="更新" /></label></td>
+						<td><label class="ui-blue"><input type="submit" name="submit" value="添加" /></label></td>
 					</tr>
 				</table>
 			</form>
