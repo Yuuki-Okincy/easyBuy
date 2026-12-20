@@ -44,6 +44,14 @@
             <version>1.2</version>
         </dependency>
 
+        <!-- 实体类使用 Lombok 生成 getter/setter/构造器。 -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.34</version>
+            <scope>provided</scope>
+        </dependency>
+
         <!-- MySQL 8 JDBC 驱动。 -->
         <dependency>
             <groupId>com.mysql</groupId>
@@ -53,11 +61,11 @@
     </dependencies>
 
     <build>
-        <!-- 保留题目要求的 src/ 源码目录，而不是改成 src/main/java。 -->
-        <sourceDirectory>${project.basedir}/src</sourceDirectory>
+        <!-- 源码实际采用标准 Maven 布局 src/main/java。 -->
+        <sourceDirectory>${project.basedir}/src/main/java</sourceDirectory>
         <resources>
             <resource>
-                <directory>${project.basedir}/src</directory>
+                <directory>${project.basedir}/src/main/resources</directory>
                 <filtering>false</filtering>
                 <excludes>
                     <exclude>**/*.java</exclude>
@@ -85,8 +93,8 @@
                 <artifactId>maven-war-plugin</artifactId>
                 <version>3.4.0</version>
                 <configuration>
-                    <!-- 保留题目要求的 web/ Web 根目录。 -->
-                    <warSourceDirectory>${project.basedir}/web</warSourceDirectory>
+                    <!-- Web 根目录实际位于 src/webapp。 -->
+                    <warSourceDirectory>${project.basedir}/src/webapp</warSourceDirectory>
                     <packagingExcludes>**/.gitkeep</packagingExcludes>
                     <failOnMissingWebXml>false</failOnMissingWebXml>
                 </configuration>
