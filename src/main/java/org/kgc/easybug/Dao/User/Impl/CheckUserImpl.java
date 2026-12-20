@@ -7,6 +7,7 @@ public class CheckUserImpl extends BaseDao implements CheckUser {
     @Override
     public boolean checkUserExist(String username) {
         try{
+            getConn();
             String sql = "select * from easybuy_user where eu_user_name=?";
             ps = conn.prepareStatement(sql);
             ps.setString(1, username);
@@ -19,13 +20,15 @@ public class CheckUserImpl extends BaseDao implements CheckUser {
             }
         }catch (Exception e){
             throw new RuntimeException(e);
+        } finally {
+            closeAll();
         }
-
     }
 
     @Override
     public boolean checkUserLogin(String username, String password) {
         try{
+            getConn();
             String sql = "select * from easybuy_user where eu_user_name=? and eu_password=?";
             ps = conn.prepareStatement(sql);
             ps.setString(1, username);
@@ -39,12 +42,15 @@ public class CheckUserImpl extends BaseDao implements CheckUser {
             }
         }catch (Exception e){
             throw new RuntimeException(e);
+        } finally {
+            closeAll();
         }
     }
 
     @Override
     public int judgeUserOrRoot(String username) {
         try{
+            getConn();
             String sql = "select eu_status from easybuy_user where eu_user_name=?";
             ps = conn.prepareStatement(sql);
             ps.setString(1, username);
@@ -62,6 +68,8 @@ public class CheckUserImpl extends BaseDao implements CheckUser {
             return 0;
         }catch (Exception e){
             throw new RuntimeException(e);
+        } finally {
+            closeAll();
         }
     }
 }
