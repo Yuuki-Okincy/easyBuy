@@ -8,8 +8,8 @@ public class UserImpl extends BaseDao implements User {
     @Override
     public int registerUser(easybuyUser user) {
         try{
-            String sql = "insert into easybuy_user values(default,?,?,?,?,?,?,?,?,?,?)";
-            executeUpdate(sql,
+            String sql = "insert into easybuy_user values(default,?,?,?,?,?,?,?,?,?)";
+            return executeUpdate(sql,
                     user.getEu_user_name(),
                     user.getEu_password(),
                     user.getEu_sex(),
@@ -23,7 +23,6 @@ public class UserImpl extends BaseDao implements User {
         }catch (Exception e){
             throw new RuntimeException(e);
         }
-        return 1;
     }
 
     //登录
